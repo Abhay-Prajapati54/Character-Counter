@@ -10,4 +10,4 @@ updatecounter();
 function updatecounter(){
 totalchar.innerText = textArea.value.length
 reamin.innerText = textArea.getAttribute("maxLength") -  textArea.value.length
-}
+} 
